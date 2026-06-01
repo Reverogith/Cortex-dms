@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+
+# Env & Secrets
+.env
+
+# Datenbank & Storage
+*.db
+*.db-shm
+*.db-wal
+backend/storage/files/
+backend/storage/previews/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
